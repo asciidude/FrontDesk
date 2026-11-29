@@ -72,7 +72,7 @@ For the purposes of this Privacy Policy:
 5. Ticket Data
 - Ticket ID
 - Ticket Opener ID (Yapin' User ID)
-- Ticket Claimer ID (Yapin' User ID)
+- Ticket Claimant ID (Yapin' User ID)
 - Ticket status (open, claimed, closed)
 - Server ID
 - Channel ID
